@@ -38,7 +38,7 @@ Let's start with the fact that I love ___Constitution___ and I will generally tr
 
 With that out of the way this is my ability distribution:
 
-| Ability | Score | ASI | Modifier | TOT |
-|:-------:|:-----:|:---:|:--------:|:---:|
-| STRENGHT | 8 | | -1 | 8 |
-| DEXTERITY | 15 | +2 | +3 | 17 |
+| Ability | Score | ASI | Total | Modifier |
+|:-------:|:-----:|:---:|:-----:|:--------:|
+| Strength | 8 | | -1 | 8 |
+| Dexterity | 15 | +2 | +3 | 17 |
