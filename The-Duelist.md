@@ -5,6 +5,7 @@
 1. [Introduction](#introduction)
 2. [Concept](#concept)
 3. [Race](#race)
+4. [Abilities](#abilities)
 
 ## Introduction <a name="introduction"></a>
 THIS IS NOT A GUIDE.
@@ -24,4 +25,19 @@ The idea for multiclassing into fighter is that our hero finds some books writte
 
 ## Race <a name="race"></a>
 I wanted it to be cool, but at the same time I wanted a little bit of silliness. I also wanted him to say:
-> "Hello, mi nombre es Fulgencio Alejandro Felipe Garcia Fecundo Diego Jose Alberto de la Santissima Trinidad Rodriguez y Calderon, but you can call me Paco" 
+> "Hello, mi nombre es Fulgencio Alejandro Felipe Garcia Fecundo Diego Jose Alberto de la Santissima Trinidad Rodriguez y Calderon, but you can call me Paco"
+and I thought that a Tabaxi would have been perfect for it.
+
+That and the fact that:
+* they are slender, justifying my STR as dumping stat
+* they have ___Feline Agility___ that in my opinion fits perfectly with the _Hit and Run_ tactics
+* they have ___Darkvision___ and a good starting skill set (___Perception___ and ___Stealth___)
+
+## Priority for abilities and their distribution <a name="stats"></a>
+Let's start with the fact that I love ___Constitution___ and I will generally try and get a very high score on that, even though it means to have a lower score in my secondary ability. I am of the opinion that, I don't want to be downed. Downed means _zero_ usefulness, I rather being charmed and start beating on a party member than be downed and do nothing. Oh the laughs...
+
+With that out of the way this is my ability distribution:
+|Ability|Score|ASI|Modifier|TOT|
+|:-----:|:---:|:-:|:------:|:-:|
+|STRENGHT|8||-1|8|
+|DEXTERITY|15|+2|+3|17|
