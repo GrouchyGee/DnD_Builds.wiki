@@ -37,6 +37,7 @@ That and the fact that:
 Let's start with the fact that I love ___Constitution___ and I will generally try and get a very high score on that, even though it means to have a lower score in my secondary ability. I am of the opinion that, I don't want to be downed. Downed means _zero_ usefulness, I rather being charmed and start beating on a party member than be downed and do nothing. Oh the laughs...
 
 With that out of the way this is my ability distribution:
+
 | Ability | Score | ASI | Modifier | TOT |
 |:-------:|:-----:|:---:|:--------:|:---:|
 | STRENGHT | 8 | | -1 | 8 |
