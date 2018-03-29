@@ -1,4 +1,6 @@
-# The Duelist - Rogue (Swashbuckler) / Fighter (Battle Master) 5ed build
+# The Duelist
+## Swashbuckler 9 - Battle Master 11
+### 5ed build
 
 # Table of Content
 1. [Introduction](#introduction)
