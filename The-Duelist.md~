@@ -29,16 +29,26 @@ I wanted it to be cool, but at the same time I wanted a little bit of silliness.
 and I thought that a Tabaxi would have been perfect for it.
 
 That and the fact that:
-* they are slender, justifying my STR as dumping stat
 * they have ___Feline Agility___ that in my opinion fits perfectly with the _Hit and Run_ tactics
 * they have ___Darkvision___ and a good starting skill set (___Perception___ and ___Stealth___)
 
 ## Priority for abilities and their distribution <a name="abilities"></a>
-Let's start with the fact that I love ___Constitution___ and I will generally try and get a very high score on that, even though it means to have a lower score in my secondary ability. I am of the opinion that, I don't want to be downed. Downed means _zero_ usefulness, I rather being charmed and start beating on a party member than be downed and do nothing. Oh the laughs...
+I AM USING A 27 POINT BUY, if you are using a different method to allocate abilities, I'm sure you are intelligent enough to understand what to do.
 
-With that out of the way this is my ability distribution:
+Let's start with the fact that I love ___Constitution___ and I will generally try and get a very high score on that, even though it means to have a lower score in my second important ability. I am of the opinion that, I don't want to be downed. Downed means _zero_ usefulness, I rather being charmed and start beating on a party member than be downed and do nothing. Oh the laughs...
+
+With that out of the way, I wanted to optimize some of the aspects trying to be true to the type of character I'm building.
+* Tabaxi are slender, that justifies my ___Strength___ dump;
+* they are not very ___Intelligent___, they are __NOT__ stupid but they usually act on _instincts_ and _awareness_ rather than contrived plans, that's why I will bump a little ___Wisdom___;
+* ___Charisma___ is important to the Swashbuckler for the bonus to initiative with ___Rakish Audacity___ and 9th level' skill ___Panache___. Since we are starting Rogue and we get plenty of proficiencies and two ___Expertise___, I think we will have plenty of bonuses to put on ___Persuasion___ without the need to waste precious initial points just to get to that __+3__ modifier in ___Charisma___.
+
+This would be my preferred ability points distribution for this build:
 
 | Ability | Score | ASI | Total | Modifier |
 |:-------:|:-----:|:---:|:-----:|:--------:|
-| Strength | 8 | | -1 | 8 |
-| Dexterity | 15 | +2 | +3 | 17 |
+| Strength | 8 | | 8 | -1 |
+| Dexterity | 15 | +2 | 17 | +3 |
+| Constitution | 15 | | 15 | +2 |
+| Intelligence | 8 | | 8 | -1 |
+| Wisdom | 12 | | 12 | +1 |
+| Charisma | 13 | 1 | 14 | +2 |
