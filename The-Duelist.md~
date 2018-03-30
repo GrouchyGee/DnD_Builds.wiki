@@ -73,6 +73,7 @@ When taking the Maneuvers, there is one that holds a lot of value and it is ___R
 > SS = Short Sword
 
 The build will progress along these lines:
+
 | Level | Class | Weapons | Sneak Attack | Features |
 |:-----:|:-----:|:-------:|:------------:|:--------:|
 | 1 | Rogue | HC | 1d6 | Expertise |
