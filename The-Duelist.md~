@@ -40,5 +40,9 @@ With that out of the way this is my ability distribution:
 
 | Ability | Score | ASI | Total | Modifier |
 |:-------:|:-----:|:---:|:-----:|:--------:|
-| Strength | 8 | | -1 | 8 |
-| Dexterity | 15 | +2 | +3 | 17 |
+| Strength | 8 | | 8 | -1 |
+| Dexterity | 15 | +2 | 17 | +3 |
+| Constitution | 15 | | 15 | +2 |
+| Wisdom | 10 | | 10 | 0 |
+| Intelligence | 8 | | 8 | -1 |
+| Charisma | 13 | 1 | 14 | +2 |
