@@ -6,6 +6,7 @@
 2. [Concept](#concept)
 3. [Race](#race)
 4. [Abilities](#abilities)
+5. [Build](#build)
 
 ## Introduction <a name="introduction"></a>
 THIS IS NOT A GUIDE.
@@ -52,3 +53,33 @@ This would be my preferred ability points distribution for this build:
 | Intelligence | 8 | | 8 | -1 |
 | Wisdom | 12 | | 12 | +1 |
 | Charisma | 13 | +1 | 14 | +2 |
+
+## Build progression <a name="build"></a>
+Level 20 build progression are useless, even in the case one wants to play a Lv20 adventure, the progression is not that helpful. In my opinion this build is great to play at medium levels (6-15), lower than 6 you are a plain Rogue and above 15 you won't get anything that will drastically change your gameplay. Fighter 3rd attack comes in play at Lv20, too late for it to be a game changer.
+
+I will list anyway all the twenty levels of the build to see full progression, so it is easier for one to make some adjustments if wanted.
+
+I also think that jumping too much between classes can be detrimental, so while we will stay on one of the two classes for a bit, we should be able grab good features that change our way to play the character thus enjoying it. We will start as Rogues because of the initial skill proficiencies and the backstory. We then proceed to grab five levels in Fighter and since we are there we also grab the sixth for the sweet ASI. We then go Rogue up to nine and then we close with the remaining levels in Fighter.
+
+If you expects that this build will talk about Booming Blade, using a Rapier with a Shield, sorry I am not. That would be a high optimized build that could use a VHuman as race and a feat at the beginning. But you won't be as cool, so deal with it.
+
+The plan with the build is to dual wield, so that we can get more opportunities to ___Sneack Attack___, after hitting our target we will move away without provocking attacks of opportunity thanks to ___Rakish Audacity___. The first two levels we won't have this opportunity, so on Lv1 we will probably stay rangedm while on Lv2 we will use our bonus action on ___Cunning Action___.
+
+When taking the Maneuvers, there is one that holds a lot of value and it is ___Riposte___ since when triggered it will allow the feline fencer to Sneak Attack outside his turn. 
+
+> SA = Sneak Attack
+> SD = Superiority Dice
+> HC = Hand Crossbow
+> SS = Short Sword
+
+The build will progress along these lines:
+| Level | Class | Weapons | Sneak Attack | Features |
+|:-----:|:-----:|:-------:|:------------:|:--------:|
+| 1 | Rogue | HC | 1d6 | Expertise |
+| 2 | Rogue | SS | 1d6 | Cunning Action |
+| 3 | Swashbuckler | SS + SS | 2d6 | Fancy Footwork, Rakish Audacity |
+| 4 | Rogue | SS + SS | 2d6 | ASI +1 Dex +1 Cos |
+| 5 | Rogue | SS + SS | 3d6 | Uncanny Dodge (Reaction) |
+| 6 | Fighter | SS + SS | 3d6 | Two Weapon Fighting, Second Wind |
+| 7 | Fighter | SS + SS | 3d6 | Action Surge |
+| 8 | Battle Master | SS + SS | 3d6 | Riposte + other two Maneuvers |
