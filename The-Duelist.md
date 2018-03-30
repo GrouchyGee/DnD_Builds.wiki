@@ -68,10 +68,10 @@ The plan with the build is to dual wield, so that we can get more opportunities 
 When taking the Maneuvers, there is one that holds a lot of value and it is ___Riposte___ since when triggered it will allow the feline fencer to Sneak Attack outside his turn. 
 
 > SA = Sneak Attack<br>
-> SD = Superiority Dice
-> HC = Hand Crossbow
-> SS = Short Sword
-> RP = Rapier
+> SD = Superiority Dice<br>
+> HC = Hand Crossbow<br>
+> SS = Short Sword<br>
+> RP = Rapier<br>
 
 The build will progress along these lines:
 
@@ -79,12 +79,21 @@ The build will progress along these lines:
 |:-----:|:-----:|:-------:|:------------:|:--------:|
 | 1 | Rogue | HC | 1d6 | Expertise |
 | 2 | Rogue | SS | 1d6 | Cunning Action |
-| 3 | Swashbuckler | SS + SS | 2d6 | Fancy Footwork, Rakish Audacity |
-| 4 | Rogue | SS + SS | 2d6 | ASI +1 Dex +1 Cos |
-| 5 | Rogue | SS + SS | 3d6 | Uncanny Dodge (Reaction) |
-| 6 | Fighter | SS + SS | 3d6 | Two Weapon Fighting, Second Wind |
-| 7 | Fighter | SS + SS | 3d6 | Action Surge |
-| 8 | Battle Master | SS + SS | 3d6 | Riposte + other two Maneuvers |
-| 9 | Battle Master | SS + SS | 3d6 | ASI +2 Dex |
-| 10 | Battle Master | 2 x SS + SS | 3d6 | Second Attack |
-| 11 | Battle Master | 2 x RP + RP | 3d6 | ASI Dual Wielder feat |
+| 3 | Swashbuckler | SS+SS | 2d6 | Fancy Footwork, Rakish Audacity |
+| 4 | Swashbuckler | SS+SS | 2d6 | ASI +1 Dex +1 Cos |
+| 5 | Swashbuckler | SS+SS | 3d6 | Uncanny Dodge (Reaction) |
+| 6 | Fighter | SS+SS | 3d6 | Two Weapon Fighting, Second Wind |
+| 7 | Fighter | SS+SS | 3d6 | Action Surge |
+| 8 | Battle Master | SS+SS | 3d6 | Riposte + other two Maneuvers |
+| 9 | Battle Master | SS+SS | 3d6 | ASI +2 Dex |
+| 10 | Battle Master | 2xSS+SS | 3d6 | Second Attack |
+| 11 | Battle Master | 2xRP+RP | 3d6 | ASI Dual Wielder feat |
+| 12 | Swashbuckler | 2xRP+RP | 3d6 | Expertise |
+| 13 | Swashbuckler | 2xRP+RP | 4d6 | Evasion |
+| 14 | Swashbuckler | 2xRP+RP | 4d6 | ASI any feat or +2 Cha |
+| 15 | Swashbuckler | 2xRP+RP | 5d6 | Panache |
+| 16 | Battle Master | 2xRP+RP | 5d6 | Study Your Enemy |
+| 17 | Battle Master | 2xRP+RP | 5d6 | ASI any feat or +2 Cha |
+| 18 | Battle Master | 2xRP+RP | 5d6 | Indomitable |
+| 19 | Battle Master | 2xRP+RP | 5d6 | Improved Combat Superiority |
+| 20 | Battle Master | 3xRP+RP | 5d6 | Third Attack |
