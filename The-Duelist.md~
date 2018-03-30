@@ -68,9 +68,11 @@ The plan with the build is to dual wield, so that we can get more opportunities 
 When taking the Maneuvers, there is one that holds a lot of value and it is ___Riposte___ since when triggered it will allow the feline fencer to Sneak Attack outside his turn. 
 
 > SA = Sneak Attack
+
 > SD = Superiority Dice
 > HC = Hand Crossbow
 > SS = Short Sword
+> RP = Rapier
 
 The build will progress along these lines:
 
@@ -84,3 +86,6 @@ The build will progress along these lines:
 | 6 | Fighter | SS + SS | 3d6 | Two Weapon Fighting, Second Wind |
 | 7 | Fighter | SS + SS | 3d6 | Action Surge |
 | 8 | Battle Master | SS + SS | 3d6 | Riposte + other two Maneuvers |
+| 9 | Battle Master | SS + SS | 3d6 | ASI +2 Dex |
+| 10 | Battle Master | 2 x SS + SS | 3d6 | Second Attack |
+| 11 | Battle Master | 2 x RP + RP | 3d6 | ASI Dual Wielder feat |

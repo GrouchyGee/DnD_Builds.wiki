@@ -67,8 +67,7 @@ The plan with the build is to dual wield, so that we can get more opportunities 
 
 When taking the Maneuvers, there is one that holds a lot of value and it is ___Riposte___ since when triggered it will allow the feline fencer to Sneak Attack outside his turn. 
 
-> SA = Sneak Attack
-
+> SA = Sneak Attack<br>
 > SD = Superiority Dice
 > HC = Hand Crossbow
 > SS = Short Sword
