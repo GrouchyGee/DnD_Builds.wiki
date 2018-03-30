@@ -27,9 +27,9 @@ The idea for multiclassing into fighter is that our hero finds some books writte
 ## Race <a name="race"></a>
 I wanted it to be cool, but at the same time I wanted a little bit of silliness. I also wanted him to say:
 > "Hello, mi nombre es Fulgencio Alejandro Felipe Garcia Fecundo Diego Jose Alberto de la Santissima Trinidad Rodriguez y Calderon, but you can call me Paco"
-and I thought that a Tabaxi would have been perfect for it.
 
-That and the fact that:
+and I thought that a Tabaxi would have been perfect for it.
+Also because:
 * they have ___Feline Agility___ that in my opinion fits perfectly with the _Hit and Run_ tactics
 * they have ___Darkvision___ and a good starting skill set (___Perception___ and ___Stealth___)
 
