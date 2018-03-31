@@ -15,7 +15,7 @@ THIS IS NOT A GUIDE.
 This is a concept build that may or may not be optimized. While the tendency is usually to "make things work well", the building process is driven by the concept, so there could be better choices available to min-max a similar build.
 
 ## Concept of the build <a name="concept"></a>
-<img src="https://scontent-lht6-1.xx.fbcdn.net/v/t31.0-8/1658338_687261511330293_399459645_o.jpg?_nc_cat=0&oh=87bf2516cb873e901230c8d949eeae83&oe=5B6C9896" width="100">
+<img src="https://scontent-lht6-1.xx.fbcdn.net/v/t31.0-8/1658338_687261511330293_399459645_o.jpg?_nc_cat=0&oh=87bf2516cb873e901230c8d949eeae83&oe=5B6C9896" width="600">
 
 The concept was born from the image above, it looks nice and it fits what I have in mind. I am also sure, that as soon as you DM hears: "I'm going to play an awesome Tabaxi Swashbuckler!" he will think of [this](https://www.moviequotesandmore.com/wp-content/uploads/2015/06/puss-in-boots-1.jpg). Please, have patience.
 
