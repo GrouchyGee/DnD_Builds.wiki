@@ -87,7 +87,7 @@ The build will progress along these lines:
 | 8 | Battle Master | SS+SS | 3d6 | Riposte + other two Maneuvers |
 | 9 | Battle Master | SS+SS | 3d6 | ASI +2 Dex |
 | 10 | Battle Master | 2xSS+SS | 3d6 | Second Attack |
-| 11 | Battle Master | 2xRP+RP | 3d6 | ASI Dual Wielder feat |
+| 11 | Battle Master | 2xRP+RP | 3d6 | ASI Any feat or +2 Cha |
 | 12 | Swashbuckler | 2xRP+RP | 3d6 | Expertise |
 | 13 | Swashbuckler | 2xRP+RP | 4d6 | Evasion |
 | 14 | Swashbuckler | 2xRP+RP | 4d6 | ASI any feat or +2 Cha |
