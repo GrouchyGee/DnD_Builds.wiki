@@ -19,7 +19,7 @@ When thinking of a Tabaxi duelist, [this](https://www.moviequotesandmore.com/wp-
 
 The character is also based on Inigo Montoya, the Spanish fencer in "The Princess Bride"
 
-In the land of far far away our feline hero is a well reknown swordsman, quick of sword and sharp of tongue. He is used to accepting a duel when a conspicuous bet is on the plate and doesn't miss the occasion to mock the adversary before the fight and once he has won. Our hero is following on the footsteps of a legend and wants to be like him... not true. He wants to be better. He is now traveling the continent in search of the best combatants, swordsmen and duelists and beat them. Duel, battle or war doesn't matter, he will rise above the others, he will became a legend.
+In the land of far far away our feline hero is a well reknown swordsman, quick of sword and sharp of tongue. He is used to accepting a duel when a conspicuous bet is on the plate and doesn't miss the occasion to mock the adversary before the fight and once he has won. Our hero is following on the footsteps of a legend and wants to be like him... not true. He wants to be better. He is now travelling the continent in search of the best combatants, swordsmen and duelists and beat them. Duel, battle or war doesn't matter, he will rise above the others, he will became a legend.
 
 Another slant on the story could be that he is looking for his nemesis, a duelist that he wasn't able to beat at first, or that he is looking for an old member of the mercenary squad that decided to betray his companions. There are multiple options, just pick one.
 
@@ -56,15 +56,15 @@ This would be my preferred ability points distribution for this build:
 | Charisma | 13 | +1 | 14 | +2 |
 
 ## Build progression <a name="build"></a>
-Level 20 build progressions are useless, even in the case one wants to play a Lv20 adventure the progression is not that helpful. In my opinion this build is great to play at medium levels (6-15), lower than 6 you are a plain Rogue and above 15 you won't get anything that will drastically change your gameplay. Fighter 3rd attack comes in play at Lv20, too late for it to be a game changer.
+Level 20 build progressions are useless, even in the case one wants to play a Lv20 adventure the progression is not that helpful. In my opinion this build is great to play at medium levels (6-15), lower than 6 you are a plain Rogue and above 15 you won't get anything that will drastically change your game play. Fighter 3rd attack comes in play at Lv20, too late for it to be a game changer.
 
 I will list anyway all the twenty levels of the build to see the full progression, so it is easier for one to make some adjustments if wanted.
 
 I also think that jumping too much between classes can be detrimental, so while we will stay on one of the two classes for a bit, we should be able grab good features that change our way to play the character thus enjoying it. We will start as Rogues because of the initial skill proficiencies and the backstory. We then proceed to grab five levels in Fighter and since we are there we also grab the sixth for the sweet ASI. We then go Rogue up to nine and then we close with the remaining levels in Fighter.
 
-If you expects that this build will talk about Booming Blade, using a Rapier with a Shield, sorry I am not. That would be a high optimized build that could use a VHuman as race and a feat at the beginning. But you won't be as cool, so deal with it.
+If you expects that this build will talk about Booming Blade, using a Rapier with a Shield, sorry I am not. That would be a high optimized build that could use a High Half Elf variant as race and the Booming Blade cantrip at the beginning. Also a VHuman with magic initiate would work, but in both cases you won't be as cool as the feline fencer, so deal with it.
 
-The plan with the build is to dual wield, so that we can get more opportunities to ___Sneack Attack___, after hitting our target we will move away without provocking attacks of opportunity thanks to ___Rakish Audacity___. The first two levels we won't have this opportunity, so on Lv1 we will probably stay rangedm while on Lv2 we will use our bonus action on ___Cunning Action___.
+The plan with the build is to dual wield, so that we can get more opportunities to ___Sneak Attack___, after hitting our target we will move away without provoking attacks of opportunity thanks to ___Rakish Audacity___. The first two levels we won't have this opportunity, so on Lv1 we will probably stay ranged while on Lv2 we will use our bonus action on ___Cunning Action___.
 
 When taking the Maneuvers, there is one that holds a lot of value and it is ___Riposte___ since when triggered it will allow the feline fencer to Sneak Attack outside his turn. 
 
@@ -104,4 +104,4 @@ As already said, the build is based on a specific idea so it is concept driven. 
 
 What I don't like about this build is the AC. We are not squishy, we go in and out without any problem and we have different ways to reduce/avoid damage. So, why do I care about the AC? Because of ___Riposte___ we need the enemy to _miss_ us. I think that having an Armour Class of 15/16/17 (maybe 18 if the feat Dual Wielder is taken) is a little to low and we won't trigger ___Riposte___ as many times as the shielded variant of this build.
 
-Taking Dual Wielder will also help with drawing/stowing two weapons at once, because from RAW you can freely interact with only one weapon during the attack action. It is also possible that your DM will totally let you ignore this frm the beginning, or at least from Lv1 in Fighter since you'll pick up Two Weapon Fighting. At that point it would be very dumb to ignore the fact that one is capable of using and fighting proficiently with two weapons, but doesn't know how to draw/stow two weapons at once.
+Taking Dual Wielder will also help with drawing/stowing two weapons at once, because from RAW you can freely interact with only one weapon during the attack action. It is also possible that your DM will totally let you ignore this from the beginning, or at least from Lv1 in Fighter since you'll pick up Two Weapon Fighting. At that point it would be very dumb to ignore the fact that one is capable of using and fighting proficiently with two weapons, but doesn't know how to draw/stow two weapons at once.
