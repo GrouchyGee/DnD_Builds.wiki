@@ -17,3 +17,4 @@ This is a concept build that may or may not be optimized. While the tendency is 
 In this case, the build choices seem to perfectly fit the concept, giving the possibility to build a nice backstory driven character that is also mechanically sound.
 
 ## Concept of the build <a name="concept"></a>
+This concept is largely based on the character of [Kvothe](http://kingkiller.wikia.com/wiki/Kvothe) from the [KingKiller Chronicle](https://en.wikipedia.org/wiki/The_Kingkiller_Chronicle) series written by [Patrick Rothfuss](https://en.wikipedia.org/wiki/Patrick_Rothfuss) and the [Vistani](https://en.wikipedia.org/wiki/Vistani) culture as seen in the [Curse of Strahd](http://dnd.wizards.com/products/tabletop-games/rpg-products/curse-strahd) adventure based on the [Romani](https://en.wikipedia.org/wiki/Romani_society_and_culture) society and culture.
