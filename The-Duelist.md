@@ -7,6 +7,7 @@
 3. [Race](#race)
 4. [Abilities](#abilities)
 5. [Build](#build)
+6. [Final thoughts](#thoughts)
 
 ## Introduction <a name="introduction"></a>
 THIS IS NOT A GUIDE.
@@ -87,7 +88,7 @@ The build will progress along these lines:
 | 8 | Battle Master | SS+SS | 3d6 | Riposte + other two Maneuvers |
 | 9 | Battle Master | SS+SS | 3d6 | ASI +2 Dex |
 | 10 | Battle Master | 2xSS+SS | 3d6 | Second Attack |
-| 11 | Battle Master | 2xRP+RP | 3d6 | ASI Any feat or +2 Cha |
+| 11 | Battle Master | 2xRP+RP | 3d6 | ASI Any feat (Dual Wielder is assumed here) or +2 Cha |
 | 12 | Swashbuckler | 2xRP+RP | 3d6 | Expertise |
 | 13 | Swashbuckler | 2xRP+RP | 4d6 | Evasion |
 | 14 | Swashbuckler | 2xRP+RP | 4d6 | ASI any feat or +2 Cha |
@@ -97,3 +98,8 @@ The build will progress along these lines:
 | 18 | Battle Master | 2xRP+RP | 5d6 | Indomitable |
 | 19 | Battle Master | 2xRP+RP | 5d6 | Improved Combat Superiority |
 | 20 | Battle Master | 3xRP+RP | 5d6 | Third Attack |
+
+## Final Thoughts <a name="thoughts"></a>
+As already said, the build is based on a specific idea so it is concept driven. If I wanted to minmax this build I would have chose to use the SCAG ___High Half Elf variant___ choosing ___Booming Blade___ as my initial cantrip. Grab a shield and we are good to go, although we will have less opportunities, on our turn, to trigger ___Sneak Attack___.
+
+What I don't like of this build is the AC. We are not squishy, we go in and out without any problem and we have different ways to reduce/avoid damage. So, why do I care about the AC? Because of ___Riposte___ we need the enemy to _miss_ us. I think that having an Armour Class of 15/16/17 (maybe 18 if the feat Dual Wielder is taken) is a little to low and we won't trigger ___Riposte___ as many times as the shielded variant of this build.
