@@ -64,7 +64,7 @@ I will list anyway all the twenty levels of the build to see the full progressio
 
 I also think that jumping too much between classes can be detrimental, so while we will stay on one of the two classes for a bit, we should be able grab good features that change our way to play the character thus enjoying it. We will start as Rogues because of the initial skill proficiencies and the backstory. We then proceed to grab five levels in Fighter and since we are there we also grab the sixth for the sweet ASI. We then go Rogue up to nine and then we close with the remaining levels in Fighter.
 
-If you expects that this build will talk about Booming Blade, using a Rapier with a Shield, sorry I am not. That would be a high optimized build that could use a High Half Elf variant as race and the Booming Blade cantrip at the beginning. Also a VHuman with magic initiate would work, but in both cases you won't be as cool as the feline fencer, so deal with it.
+If you expects that this build will talk about Booming Blade, using a Rapier with a Shield, sorry I am not. That would be a high optimized build that could use a Half Elf Moon/Sun as race and the Booming Blade cantrip at the beginning. Also a VHuman with magic initiate would work, but in both cases you won't be as cool as the feline fencer, so deal with it.
 
 The plan with the build is to dual wield, so that we can get more opportunities to ___Sneak Attack___, after hitting our target we will move away without provoking attacks of opportunity thanks to ___Rakish Audacity___. The first two levels we won't have this opportunity, so on Lv1 we will probably stay ranged while on Lv2 we will use our bonus action on ___Cunning Action___.
 
@@ -102,7 +102,7 @@ The build will progress along these lines:
 | 20 | Battle Master | 3xRP+RP | 5d6 | Third Attack |
 
 ## Final Thoughts <a name="thoughts"></a>
-As already said, the build is based on a specific idea so it is concept driven. If I wanted to minmax this build I would have chose to use the SCAG ___High Half Elf variant___ choosing ___Booming Blade___ as my initial cantrip. Grab a shield and overshoot ___Dexterity___ so at Lv4 we could pick up ___Elven Accuracy___ feat ad we are good to go.
+As already said, the build is based on a specific idea so it is concept driven. If I wanted to minmax this build I would have chose to use the SCAG ___Half Elf Moon/Sun___ choosing ___Booming Blade___ as my initial cantrip. Grab a shield and overshoot ___Dexterity___ so at Lv4 we could pick up ___Elven Accuracy___ feat ad we are good to go.
 
 What I don't like about this build is the AC. We are not squishy, we go in and out without any problem and we have different ways to reduce/avoid damage. So, why do I care about the AC? Because of ___Riposte___ we need the enemy to _miss_ us. I think that having an Armour Class of 15/16/17 (maybe 18 if the feat Dual Wielder is taken) is a little to low and we won't trigger ___Riposte___ as many times as the shielded variant of this build.
 
