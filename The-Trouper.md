@@ -64,3 +64,7 @@ This would be my preferred ability points distribution for this build:
 | Charisma | 15 | +2 | 17 | +3 |
 
 ## Build progression <a name="build"></a>
+There is a decision to make here, depending when you are starting to play the build. If you are starting to play at Lv1 you could either start with the level in Hexblade, in this case the assassination of your family already happened and you can develop your character from here. An alternative is to "play" the assassination of your family, in this case it would be great to start at Lv1 Bard, then go for the rite of passage (1 Hexblade) then develop your character from this point. In any case the differences between the two starts are minimal and a matter of preferences.
+
+I'll start with one level in Bard (to represent my initial training years with the troupe) then take one level in Hexblade and then Bard again. I we want to go for the 2nd or the 3rd level in Hexblade, it would be good to do so after Lv6 Bard so we don't delay too much the second attack.
+
