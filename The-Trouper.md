@@ -27,6 +27,6 @@ This concept is largely based on the character of [Kvothe](http://kingkiller.wik
 
 > He chose the blade, he was always good with those a really liked feeling the light weight on his side of the trousers. He touched the hilt and a river of images flooded his mind; images of glory and legends, adventures and monsters and riches. Our hero decided to train a bit that night, the next day would have been his first show as a trouper. He went into the woods. like he has always done in the past years when he didn't want to be watched. Drawing his new sword was a nice sensation, a couple of swings and some juggling with the new blade felt great. After about two hours of training our boy, now a man, lay down on the refreshing grass and fell asleep. He woke up at late night in the middle of the encampment to the smell of smoke. All the caravans were on fire, the bodies of the other troupers laying everywhere lifeless. By instinct our hero put his hand on the hilt of the sword, feeling a cold watery sensation. Turning his eyes to the blade, it was soaked in blood.
 
-This is my personal twist, to justify one level in Hexblade, but you can go an spun your own stuff. Attaboy.
+This is my personal twist, to justify one level in Hexblade, but you can go an spin your own stuff. Attaboy.
 
 ## Race 
