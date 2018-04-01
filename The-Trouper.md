@@ -69,4 +69,14 @@ I'll start with one level in Bard (to represent my initial training years with t
 | Level | Class | Features |
 |:-----:|:-----:|:--------:|
 | 1 | Bard | Bardic inspiration (d6) |
-| 1 | Hexblade | Bardic inspiration (d6) |
+| 2 | Hexblade | Hex Warrior, Hexblade's Curse |
+| 3 | Bard | Jack of all Trades, Song of Rest (d6) |
+| 4 | Blade | Fighting Style Dueling, Blade Flourishes, Expertise |
+| 5 | Blade | ASI - Elven Accuracy +1 CHA |
+| 6 | Blade | Bardic Inspiration (d8), Font of Inspiration |
+| 7 | Blade | Extra Attack |
+
+At this point one could go full Bard or add 1 or 2 levels of Warlock. These two levels can be role played in conjunction with the DM as something that happens to the sword (the sword awakens?) or something that has to do with the death of your family.
+
+| 8 | Hexblade | 2 invocations |
+| 9 | Hexblade | Warlock Pact |
