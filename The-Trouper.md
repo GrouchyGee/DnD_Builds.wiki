@@ -29,4 +29,15 @@ This concept is largely based on the character of [Kvothe](http://kingkiller.wik
 
 This is my personal twist, to justify one level in Hexblade, but you can go an spin your own stuff. Attaboy.
 
-## Race 
+## Race
+The ___Half Elf___ is always one of the best choices for a ___Charisma___ build, but in this case, the cliche of the half race not accepted by the human and elven race, seems to fit the nomadic nature of the troupers. ___VHumans___ are also a good choice for their initial feat, and would also fit with the backstory. Other races (always look for that boost in ___Charisma___) would also work, like the ___Tiefling___ but to be honest it is a bit harder for me to fit them with the backstory.
+
+A mechanically better choice could be the ___Half Elf Drow___, play that if you like it.
+
+If you think that playing a tiefling raised by humans that cuts his horns/tails/whatever is cool... well that's your choice. I don't like it, but you might. It seems to me that playing the _"snowflake"_ has become the new cliche.
+
+Half Elf provides with:
+* ___Skill proficiencies!___ I love those;
+* ___Darkvision___ and some resistances;
+* Boost in our primary ability plus small boost to two secondary abilities.
+It is an overused good package and I like it.
