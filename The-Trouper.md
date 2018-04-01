@@ -1,5 +1,5 @@
 ## Half Elf
-## Hexblade / Bard College of Swords
+## Hexblade 1 (2-3)/ Bard College of Swords 19 (18-17)
 
 # Table of Content
 1. [Introduction](#introduction)
@@ -78,5 +78,9 @@ I'll start with one level in Bard (to represent my initial training years with t
 
 At this point one could go full Bard or add 1 or 2 levels of Warlock. These two levels can be role played in conjunction with the DM as something that happens to the sword (the sword awakens?) or something that has to do with the death of your family.
 
+| Level | Class | Features |
+|:-----:|:-----:|:--------:|
 | 8 | Hexblade | 2 invocations |
 | 9 | Hexblade | Warlock Pact |
+
+At this point I would go full Bard anyway.
