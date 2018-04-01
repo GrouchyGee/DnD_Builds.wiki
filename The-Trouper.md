@@ -84,3 +84,8 @@ At this point one could go full Bard or add 1 or 2 levels of Warlock. These two 
 | 9 | Hexblade | Warlock Pact |
 
 At this point I would go full Bard anyway.
+
+## Final Thoughts <a name="thoughts"></a>
+This build even though is concept driven, it feels as optimized as it gets. It has two attacks, nice things from the Blade and the Hex blade, good AC, good melee damage (can even make use of the SCAG _Blade_ cantrip) and good ranged damage with Eldritch Blast. The build is SAD (Single Ability Dependent) and works well together.
+
+What I don't like is that this build feels overused. I love the story behind it, but it seems that everywhere a 1 level dip in Hexblade is sweet ambrosia from the gods. Also if the DM doesn't help you in developing your story, this build remains only a nice extremely well optimized gish build. I know that the last reason feels weak since this can happen with every build, but I feel it weights particularly with this one.
