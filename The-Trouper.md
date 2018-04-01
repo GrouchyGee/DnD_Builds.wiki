@@ -30,9 +30,7 @@ This concept is largely based on the character of [Kvothe](http://kingkiller.wik
 This is my personal twist, to justify one level in Hexblade, but you can go an spin your own stuff. Attaboy.
 
 ## Race
-The ___Half Elf___ is always one of the best choices for a ___Charisma___ build, but in this case, the cliche of the half race not accepted by the human and elven race, seems to fit the nomadic nature of the troupers. ___VHumans___ are also a good choice for their initial feat, and would also fit with the backstory. Other races (always look for that boost in ___Charisma___) would also work, like the ___Tiefling___ but to be honest it is a bit harder for me to fit them with the backstory.
-
-A mechanically better choice could be the ___Half Elf Drow___, play that if you like it.
+The ___Half Elf___ is always one of the best choices for a ___Charisma___ build, but in this case, the cliche of the half race not accepted by the human and elven race, seems to fit the nomadic nature of the troupers. ___VHumans___ are also a good choice for their initial feat (Warcaster), and would also fit with the backstory. Other races (always look for that boost in ___Charisma___) would also work, like the ___Tiefling___ but to be honest it is a bit harder for me to fit them with the backstory. A mechanically better choice could also be the ___Half Elf Drow___, play that if you like it.
 
 If you think that playing a tiefling raised by humans that cuts his horns/tails/whatever is cool... well that's your choice. I don't like it, but you might. It seems to me that playing the _"snowflake"_ has become the new cliche.
 
@@ -68,3 +66,7 @@ There is a decision to make here, depending when you are starting to play the bu
 
 I'll start with one level in Bard (to represent my initial training years with the troupe) then take one level in Hexblade and then Bard again. I we want to go for the 2nd or the 3rd level in Hexblade, it would be good to do so after Lv6 Bard so we don't delay too much the second attack.
 
+| Level | Class | Features |
+|:-----:|:-----:|:--------:|
+| 1 | Bard | Bardic inspiration (d6) |
+| 1 | Hexblade | Bardic inspiration (d6) |
