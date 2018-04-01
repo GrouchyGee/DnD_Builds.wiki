@@ -21,7 +21,7 @@ The concept was born from the image above, it looks nice and it fits what I have
 
 The character is also based on Inigo Montoya, the Spanish fencer in "The Princess Bride".
 
-In the land of far far away our feline hero is a well reknown swordsman, quick of sword and sharp of tongue. He is used to accepting a duel when a conspicuous bet is on the plate and doesn't miss the occasion to mock the adversary before the fight and once he has won. Our hero is following on the footsteps of a legend and wants to be like him... not true. He wants to be better. He is now travelling the continent searching for the best combatants, swordsmen and duelists with one goal in mind, beat them all. Duel, battle or war doesn't matter, he will rise above the others, he will became a legend.
+> In the land of far far away our feline hero is a well reknown swordsman, quick of sword and sharp of tongue. He is used to accepting a duel when a conspicuous bet is on the plate and doesn't miss the occasion to mock the adversary before the fight and once he has won. Our hero is following on the footsteps of a legend and wants to be like him... not true. He wants to be better. He is now travelling the continent searching for the best combatants, swordsmen and duelists with one goal in mind, beat them all. Duel, battle or war doesn't matter, he will rise above the others, he will became a legend.
 
 Another slant on the story could be that he is looking for his nemesis, a duelist that he wasn't able to beat at first, or that he is looking for an old member of the mercenary squad that decided to betray his companions. There are multiple options, just pick one.
 
