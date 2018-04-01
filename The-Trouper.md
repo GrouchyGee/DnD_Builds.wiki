@@ -19,7 +19,7 @@ In this case, the build choices seem to perfectly fit the concept, giving the po
 ## Concept of the build <a name="concept"></a>
 This concept is largely based on the character of [Kvothe](http://kingkiller.wikia.com/wiki/Kvothe) from the [KingKiller Chronicle](https://en.wikipedia.org/wiki/The_Kingkiller_Chronicle) series written by [Patrick Rothfuss](https://en.wikipedia.org/wiki/Patrick_Rothfuss) and the [Vistani](https://en.wikipedia.org/wiki/Vistani) culture as seen in the [Curse of Strahd](http://dnd.wizards.com/products/tabletop-games/rpg-products/curse-strahd) adventure, that is in turn based on the [Romani](https://en.wikipedia.org/wiki/Romani_society_and_culture) society and culture.
 
-<img src="https://pre00.deviantart.net/e8cf/th/pre/f/2011/094/7/0/fred_by_viria13-d3d7nbp.jpg" align="right">
+<img src="https://pre00.deviantart.net/e8cf/th/pre/f/2011/094/7/0/fred_by_viria13-d3d7nbp.jpg" width="300" align="right">
 
 > Our hero was born on the road, son of a couple of travellers, entertainers and troupers, he was raised since the beginning to be an entertainer. He learned to talk soft and banter loud, he was taught how to sing, dance, juggle and entertain the lowest of the crowd as well as the aristocracy. At the age of eighteen it is time now for his rite of passage into adulthood and as a consequence the passage from student to full fledged trouper. 
 
