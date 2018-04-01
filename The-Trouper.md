@@ -41,3 +41,26 @@ Half Elf provides with:
 * ___Darkvision___ and some resistances;
 * Boost in our primary ability plus small boost to two secondary abilities.
 It is an overused good package and I like it.
+
+## Priority for abilities and their distribution <a name="abilities"></a>
+I AM USING A 27 POINT BUY, if you are using a different method to allocate abilities, I'm sure you are intelligent enough to understand what to do.
+
+Let's start with the fact that I love ___Constitution___ and I will generally try and get a very high score on that, even though it means to have a lower score in my second important ability. I am of the opinion that I don't want to be downed. Downed means _zero_ usefulness, I'd rather be charmed and start beating on a party member than be downed and do nothing. Oh the laughs...
+
+With that out of the way, I wanted to optimize some of the aspects trying to be true to the type of character I'm building.
+* Half Elves are not that strong, especially an eighteen years old boy, that justifies my ___Strength___ dump;
+* ___Intelligence___ and ___Wisdom___ could be both dump stats, but we will have some leftover points to distribute. If you think that our hero is a street raised, insightful, smart kid then put them in ___Intelligence___; if you think instead that the young age will give him the cocky, brash, "know it all" attitude of the teenager, but thanks to the teachings he is at least very perceptive and observant then dump ___INT___ and put the rest in ___Wisdom___. Since my idea is based on [Kvothe](http://kingkiller.wikia.com/wiki/Kvothe), I see him more like the latter.
+* ___Charisma___ is your bread and butter, the words to your melody, the steps to your dance, your real muscles other than that awesome smug face, overshoot this, that's the plan.
+
+This would be my preferred ability points distribution for this build:
+
+| Ability | Score | Racial | Total | Modifier |
+|:-------:|:-----:|:------:|:-----:|:--------:|
+| Strength | 8 | | 8 | -1 |
+| Dexterity | 13 | +1 | 14 | +2 |
+| Constitution | 15 | +1 | 16 | +3 |
+| Intelligence | 8 | | 8 | -1 |
+| Wisdom | 12 | | 12 | +1 |
+| Charisma | 15 | +2 | 17 | +3 |
+
+## Build progression <a name="build"></a>
