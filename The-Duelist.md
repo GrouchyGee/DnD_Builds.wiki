@@ -81,10 +81,10 @@ The build will progress along these lines:
 | Level | Class | Weapons | Sneak Attack | Features |
 |:-----:|:-----:|:-------:|:------------:|:--------:|
 | 1 | Rogue | HC | 1d6 | Expertise |
-| 2 | Rogue | SS | 1d6 | Cunning Action |
+| 2 | Rogue | SS+SS | 1d6 | Cunning Action |
 | 3 | Swashbuckler | SS+SS | 2d6 | Fancy Footwork, Rakish Audacity |
 | 4 | Swashbuckler | SS+SS | 2d6 | ASI +1 Dex +1 Cos |
-| 5 | Swashbuckler | SS+SS | 3d6 | Uncanny Dodge (Reaction) |
+| 5 | Swashbuckler | SS+SS | 3d6 | Uncanny Dodge |
 | 6 | Fighter | SS+SS | 3d6 | Two Weapon Fighting, Second Wind |
 | 7 | Fighter | SS+SS | 3d6 | Action Surge |
 | 8 | Battle Master | SS+SS | 3d6 | Riposte + other two Maneuvers |
