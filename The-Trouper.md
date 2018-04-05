@@ -83,7 +83,7 @@ At this point one could go full Bard or add 1 or 2 levels of Warlock. These two 
 | 8 | Hexblade | 2 invocations |
 | 9 | Hexblade | Warlock Pact |
 
-At this point I would go full Bard anyway.
+At this point I would go full Bard.
 
 ## Final Thoughts <a name="thoughts"></a>
 This build even though is concept driven, it feels as optimized as it gets. It has two attacks, nice things from the Blade and the Hex blade, good AC, good melee damage (can even make use of the SCAG _Blade_ cantrip) and good ranged damage with Eldritch Blast. The build is SAD (Single Attribute Dependent) and works well together.
