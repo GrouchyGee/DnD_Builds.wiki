@@ -102,7 +102,7 @@ The build will progress along these lines:
 | 20 | Battle Master | 3xRP+RP | 5d6 | Third Attack |
 
 ## Final Thoughts <a name="thoughts"></a>
-As already said, the build is based on a specific idea so it is concept driven. If I wanted to minmax this build I would have chose to use the SCAG ___Half Elf Moon/Sun___ choosing ___Booming Blade___ as my initial cantrip. Grab a shield and overshoot ___Dexterity___ so at Lv4 we could pick up ___Elven Accuracy___ feat ad we are good to go.
+As already said, the build is based on a specific idea so it is concept driven. If I wanted to minmax this build I would have chosen to use the SCAG ___Half Elf Moon/Sun___ choosing ___Booming Blade___ as my initial cantrip. Grab a shield and overshoot ___Dexterity___ so at Lv4 I could pick ___Elven Accuracy___ feat and that's as good as it gets.
 
 What I don't like about this build is the AC. We are not squishy, we go in and out without any problem and we have different ways to reduce/avoid damage. So, why do I care about the AC? Because of ___Riposte___ we need the enemy to _miss_ us. I think that having an Armour Class of 15/16/17 (maybe 18 if the feat Dual Wielder is taken) is a little to low and we won't trigger ___Riposte___ as many times as the shielded variant of this build.
 
