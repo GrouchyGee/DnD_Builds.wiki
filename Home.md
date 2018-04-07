@@ -4,5 +4,5 @@ It might not be optimized (they rarely are) but they are for sure playable and e
 
 > This is not the page with perfectly optimized builds you are looking for...
 
-Hope you enjoy them,
+Hope you enjoy them,<br>
 G.
