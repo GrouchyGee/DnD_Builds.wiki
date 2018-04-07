@@ -1,5 +1,5 @@
 ## Half Elf
-## Hexblade 1 (2-3)/ Bard College of Swords 19 (18-17)
+## Hexblade 1 (2-3)/ Bard College of Swords X
 
 # Table of Content
 1. [Introduction](#introduction)
