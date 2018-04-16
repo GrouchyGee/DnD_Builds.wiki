@@ -16,7 +16,7 @@ This is a concept build that may or may not be optimized. While the tendency is 
 
 ## Concept of the build <a name="concept"></a>
 
-The concept for this build was born when a dear friend of mine (coming from the land down under) was going to DM a one-shot for me and my wife. Knowing already that it was going to be incredibly fun, we (again my wife and I) took the decision that we would play some anti-heroes for once.
+The concept for this build was born when a dear friend of mine (coming from the land down under) was going to DM for me a one-shot. Knowing already that it was going to be incredibly fun, I quickly had this idea that I would play an anti-hero for once.
 
-WIP
+> WIP
 ## Race <a name="race"></a>
