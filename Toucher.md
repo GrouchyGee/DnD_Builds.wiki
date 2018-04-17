@@ -16,7 +16,8 @@ This is a concept build that may or may not be optimized. While the tendency is 
 
 ## Concept of the build <a name="concept"></a>
 
-The concept for this build was born when a dear friend of mine (coming from the land down under) was going to DM for me a one-shot. Knowing already that it was going to be incredibly fun, I quickly had this idea that I would play an anti-hero for once.
+The concept for this build was born when a dear friend of mine (coming from the land down under) was going to DM for me a one-shot. Knowing already that it was going to be incredibly fun, I quickly had this idea that I would play differently, an anti-hero perhaps.
 
-> WIP
+> "A khraal a kaarogaaluur maagaan, KHRUUL!" 
 ## Race <a name="race"></a>
+https://cdna.artstation.com/p/assets/images/images/001/273/582/large/ari-yanto-compose2.jpg?1443420460
