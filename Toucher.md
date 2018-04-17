@@ -26,4 +26,8 @@ The concept for this build was born when a dear friend of mine (coming from the 
 >
 >I must leave as soon as possible to assess the situation. I'm not the only one from that village, so I won't walk alone, but I'm the only one that received a message. Either someone I know is still alive or it is a trap. Filthy humans always plotting against us, always thinking they are best, always smelling disgusting. I will rip apart anyone who did this, I will rip them apart and I'll eat their flesh.
 
+The idea is of a goblin that is a death cleric. A 'healer' for the tribes of goblins (and orcs) that go to war, a healer that knows how to fight. The first level in fighter is for all the same reasons (proficiencies and Second Wind) justified by the fact that the goblin has experience in war, the rest is death cleric.
+ 
 ## Race <a name="race"></a>
+Goblin offers a unique ability on a bonus action seen only on the Rogue class in ___Nible Escape___
+WIP
