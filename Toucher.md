@@ -30,5 +30,4 @@ The idea is of a goblin that is a death cleric. A 'healer' for the tribes of gob
  
 ## Race <a name="race"></a>
 Goblin with __Nimble Escape__ offers a unique ability on a bonus action seen only on the Rogue class. This allows for a very neat hit and run tactic.
-__Fury of the Small_ and
-WIP
+__Fury of the Small__ will contribute together with __Touch of Death__ (Channel Divinity) to the damage.
