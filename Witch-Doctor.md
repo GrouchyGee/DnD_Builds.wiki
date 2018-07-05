@@ -1,5 +1,5 @@
-## Goblin
-## Fighter 1 - Death Cleric X
+## Goblin / VHuman
+## Fighter 1 (2-3) / Death Cleric X
 
 # Table of Content
 1. [Introduction](#introduction)
