@@ -27,10 +27,10 @@ This would be my preferred ability points distribution for this build:
 | Ability | Score | Racial | Total | Modifier |
 |:-------:|:-----:|:------:|:-----:|:--------:|
 | Strength | 8 | | 8 | -1 |
-| Dexterity | 8 | | 8 | -1 |
-| Constitution | 8 | | 8 | -1 |
-| Intelligence | 8 | | 8 | -1 |
-| Wisdom | 8 | | 8 | -1 |
+| Dexterity | 15 | +1 | 16 | +3 |
+| Constitution | 14 | | 14 | +2 |
+| Intelligence | 15 | +1 | 16 | +3 |
+| Wisdom | 10 | | 10 | 0 |
 | Charisma | 8 | | 8 | -1 |
 
 ## Build progression <a name="build"></a>
