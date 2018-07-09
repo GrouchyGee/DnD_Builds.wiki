@@ -33,6 +33,8 @@ This would be my preferred ability points distribution for this build:
 | Wisdom | 10 | | 10 | 0 |
 | Charisma | 8 | | 8 | -1 |
 
+Feat: Dual Wielder.
+
 ## Build progression <a name="build"></a>
 Level 20 build progressions are useless, even in the case one wants to play a Lv20 adventure the progression is not that helpful. I will probably list the breakpoints, leaving open the build for any change.
 
