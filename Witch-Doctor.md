@@ -75,7 +75,7 @@ With VHuman we get a slightly different array of skills:
 ## Build progression <a name="build"></a>
 Level 20 build progressions are useless, even in the case one wants to play a Lv20 adventure the progression is not that helpful. I will probably list the breakpoints, leaving open the build for any change.
 
-Remember the build is created with the idea in mind of this weird looking guy that jumps in melee, says some guttural words and touches his victims causing necrotic pain (Inflict Wounds, Vampiric Touch) or slices them open and then if needed has the possibility to disengage. High HP and AC paired with the healing from necrotic spells makes it very resilient. From distance he makes use of debuffing spells like Chill Touch or twins his favourite cantrip: Toll the Dead.
+Remember the build is created with the idea in mind of this weird looking guy that jumps in melee, says some guttural words and touches his victims causing necrotic pain (Inflict Wounds, Vampiric Touch) or slices them open and then if needed has the possibility to disengage. High HP and AC paired with the healing from necrotic spells makes it very resilient. From distance he makes use of debuffing spells like Chill Touch or twinning his favourite cantrip: Toll the Dead.
 
 After writing it, it appears that the Goblin build tends to be a little more melee oriented, while the human build seems to be more caster-y.
 
