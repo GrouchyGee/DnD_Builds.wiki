@@ -77,7 +77,7 @@ From Lv9 onwards I would level up as a Zealot.
 
 ___IMPORTANT___: What weapon should you use?
 
-[HERE](https://www.reddit.com/r/DnD/comments/7xs8mz/5e_when_to_use_greatsword_vs_greataxe/) you can find the actual reason backed up by Math and confirmed by automation. In short for this specific build you should use __Greatsword__ until you reach level 12 (using the 5barb/3fight/xbarb distribution) in which you should switch at the point to __Greataxe__.
+[HERE](https://www.reddit.com/r/DnD/comments/7xs8mz/5e_when_to_use_greatsword_vs_greataxe/) you can find the actual explanation backed up by Math and confirmed by Automation. In short for this specific build you should use __Greatsword__ until you reach level 12 (using the 5barb/3fight/xbarb distribution) in which you should switch at the point to __Greataxe__.
 
 ## Final Thoughts <a name="thoughts"></a>
 This is a very nice build. Whoever is going to play a combat based campaign, I think will enjoy the big numbers of this build. It is also in my opinion easy to pick up for a new D&D player. A downside of the build is that it can bee too much one dimensional. There are opportunities for a great character development, but the mechanics are fairly simple.
