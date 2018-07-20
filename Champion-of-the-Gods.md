@@ -24,7 +24,9 @@ My personal spin for the background was correlated to the Goblin Witch Doctor st
 
 >This morning someone told me that humans raided my village, it's impossible. I cannot leave here, I cannot abandon battle! Still if the lie is true, I need vengeance... I'll decide tonight after this battle.
 
-My friend's spin on this build concept was instead about this warrior figure, a legend called the Undying Warrior. The TL;DR of the story is that in a primitive tribe there is this warrior that seems unable to die... well not really. The warrior can die, but can also be resurrected with ease. So the tribe keeps him dead until there is a hard task to overcame for which the warrior gets resurrected and then killed at the end of the task. The warrior is tired of this cycle since he is awaken on different eras where everything is changed. He doesn't have relatives alive anymore, he is alone and he has to serve the present chief of the village doesn't matter the reasons. He would like to just rest in peace for ever.
+My friend's spin on this build concept was instead about this warrior figure, a legend called the Undying Warrior.
+The TL;DR of the story is that in a primitive tribe there is this warrior that seems unable to die... well not really. The warrior can die, but can also be resurrected with ease. So the tribe keeps him dead until there is a hard task to overcame for which the warrior gets resurrected and then killed at the end of the task.
+The warrior is tired of this cycle since he is awaken on different eras where everything is changed. He doesn't have relatives alive anymore, he is alone and he has to serve the present chief of the village doesn't matter the reasons. He would like to just rest in peace for ever.
  
 ## Priority for abilities and their distribution <a name="abilities"></a>
 I AM USING A 27 POINT BUY, if you are using a different method to allocate abilities, I'm sure you are intelligent enough to understand what to do.
@@ -33,6 +35,8 @@ Let's start with the fact that I love ___Constitution___ and I will generally tr
 I will try to get ***always*** the highest possible score in COS.
 
 This would be my preferred ability points distribution for this build:
+
+__Half-Orc option__
 
 | Ability | Score | Racial | Total | Modifier |
 |:-------:|:-----:|:------:|:-----:|:--------:|
@@ -43,7 +47,13 @@ This would be my preferred ability points distribution for this build:
 | Wisdom | 10 | | 10 | 0 |
 | Charisma | 8 | | 8 | -1 |
 
-The idea for this distribution is to grab at Lv4 the Half-Orc feat __Orchish Fury__
+The idea for this distribution is to grab at Lv4 the Half-Orc feat __Orchish Fury__ and then pump STR and COS while trying to squeeze in GWM.
+
+Alternatives could be __Goliath__, __Bugbear__ or the __Mountain Dwarf__.
+* The Goliath offer some damage reduction with __Stone Endurance__
+* The Bugbear has reach and a damage bonus on surprise attack
+* The mighty and bearded dwarf allows for a sweet +2 in STR and COS
+Pick your flavour.
 
 ## Build progression <a name="build"></a>
 Level 20 build progressions are useless, even in the case one wants to play a Lv20 adventure the progression is not that helpful. I will probably list the breakpoints, leaving open the build for any change.
