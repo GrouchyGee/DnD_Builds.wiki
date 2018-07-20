@@ -50,7 +50,7 @@ __Half-Orc option__
 The idea for this distribution is to grab at Lv4 the Half-Orc feat __Orchish Fury__ or __GWM__ and squeeze in at some point the feat that wasn't taken while at the same time pump STR. Costitution is in this case whenever possible. Between damage reduction, highest HP dice and easy resurrection the priority of this skills is scaled down (even for me!).
 
 Alternatives could be __Goliath__, __Bugbear__ or the __Mountain Dwarf__.
-* The Goliath offer some damage reduction with __Stone Endurance__
+* The Goliath offer some damage reduction with Stone Endurance
 * The Bugbear has reach and a damage bonus on surprise attack
 * The mighty and bearded Dwarf allows for a sweet +2 in STR and COS
 Pick your flavour but all of those will provide with less crit potential.
