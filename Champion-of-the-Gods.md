@@ -65,8 +65,15 @@ The build will progress along these lines:
 |:-----:|:-----:|:--------:|
 | 1 | Barbarian | RAGE, Unarmoured Defense (even though I think wearing armor at this level might be better) |
 | 2 | Barbarian | Reckless Attack |
-| 3 | Barbarian | Zelot sweetness |
-| 4 | Barbarian |  |
-| 5 | Barbarian | RAGE, Unarmoured Defense (even though I think wearing armor at this level might be better) |
+| 3 | Zealot | Zelot sweetness |
+| 4 | Zealot | ASI: feat Orchish Fury |
+| 5 | Zealot | Second Attack |
+| 6 | Fighter | Fighting style: GWF, Second Wind |
+| 7 | Fighter | Action Surge |
+| 8 | Champion | Champion sweetness |
+| ... | | |
+
+From Lv9 onwards I would level up as a Zealot.
 
 ## Final Thoughts <a name="thoughts"></a>
+This is a very nice build. Whoever is going to play a combat based campaign, I think will enjoy the big numbers of this build. It is also in my opinion easy to pick up for a new D&D player. A downside of the build is that it can bee too much one dimensional. There are opportunities for a great character development, but the mechanics are fairly simple.
