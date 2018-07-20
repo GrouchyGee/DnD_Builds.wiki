@@ -76,6 +76,7 @@ The build will progress along these lines:
 From Lv9 onwards I would level up as a Zealot.
 
 ___IMPORTANT___: What weapon should you use?
+
 [HERE](https://www.reddit.com/r/DnD/comments/7xs8mz/5e_when_to_use_greatsword_vs_greataxe/) you can find the actual reason backed up by Math and confirmed by automation. In short for this specific build you should use __Greatsword__ until you reach level 12 (using the 5barb/3fight/xbarb distribution) in which you should switch at the point to __Greataxe__.
 
 ## Final Thoughts <a name="thoughts"></a>
