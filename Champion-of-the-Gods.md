@@ -33,12 +33,14 @@ This would be my preferred ability points distribution for this build:
 
 | Ability | Score | Racial | Total | Modifier |
 |:-------:|:-----:|:------:|:-----:|:--------:|
-| Strength | 8 | | 8 | -1 |
-| Dexterity | 8 | | 8 | -1 |
-| Constitution | 8 | | 8 | -1 |
+| Strength | 15 | +2 | 17 | +3 |
+| Dexterity | 14 | | 14 | +2 |
+| Constitution | 15 | +1 | 16 | +3 |
 | Intelligence | 8 | | 8 | -1 |
-| Wisdom | 8 | | 8 | -1 |
+| Wisdom | 10 | | 10 | 0 |
 | Charisma | 8 | | 8 | -1 |
+
+The idea for this distribution is to grab at Lv4 the Half-Orc feat __Orchish Fury__
 
 ## Build progression <a name="build"></a>
 Level 20 build progressions are useless, even in the case one wants to play a Lv20 adventure the progression is not that helpful. I will probably list the breakpoints, leaving open the build for any change.
