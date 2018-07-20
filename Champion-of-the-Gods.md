@@ -47,21 +47,26 @@ __Half-Orc option__
 | Wisdom | 10 | | 10 | 0 |
 | Charisma | 8 | | 8 | -1 |
 
-The idea for this distribution is to grab at Lv4 the Half-Orc feat __Orchish Fury__ and then pump STR and COS while trying to squeeze in GWM.
+The idea for this distribution is to grab at Lv4 the Half-Orc feat __Orchish Fury__ or __GWM__ and squeeze in at some point the feat that wasn't taken while at the same time pump STR. Costitution is in this case whenever possible. Between damage reduction, highest HP dice and easy resurrection the priority of this skills is scaled down (even for me!).
 
 Alternatives could be __Goliath__, __Bugbear__ or the __Mountain Dwarf__.
 * The Goliath offer some damage reduction with __Stone Endurance__
 * The Bugbear has reach and a damage bonus on surprise attack
-* The mighty and bearded dwarf allows for a sweet +2 in STR and COS
-Pick your flavour.
+* The mighty and bearded Dwarf allows for a sweet +2 in STR and COS
+Pick your flavour but all of those will provide with less crit potential.
 
 ## Build progression <a name="build"></a>
 Level 20 build progressions are useless, even in the case one wants to play a Lv20 adventure the progression is not that helpful. I will probably list the breakpoints, leaving open the build for any change.
+The Half-Orc build is obviously built as a crit fisher type of build so Champion is the obvious choice. Having said that my personal thoughts are that we need that 2nd attack as soon as possible so we don't fall behind in damage, since it should be our job to hurt the guys that need hurting. So Champion will need to wait until lvl 6 and then at 8 the build is finally online. 
 
 The build will progress along these lines:
 
 | Level | Class | Features |
 |:-----:|:-----:|:--------:|
-| ... | | |
+| 1 | Barbarian | RAGE, Unarmoured Defense (even though I think wearing armor at this level might be better) |
+| 2 | Barbarian | Reckless Attack |
+| 3 | Barbarian | Zelot sweetness |
+| 4 | Barbarian |  |
+| 5 | Barbarian | RAGE, Unarmoured Defense (even though I think wearing armor at this level might be better) |
 
 ## Final Thoughts <a name="thoughts"></a>
