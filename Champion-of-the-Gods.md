@@ -1,5 +1,5 @@
-## XX
-## X / X 
+## Half-Orc
+## 17 Barbarian Zelot / 3 Fighter Champion
 
 # Table of Content
 1. [Introduction](#introduction)
@@ -15,6 +15,12 @@ THIS IS NOT A GUIDE.
 This is a concept build that may or may not be optimized. While the tendency is usually to "make things work well", the building process is driven by the concept, so there could be better choices available to min-max a similar build.
 
 ## Concept of the build <a name="concept"></a>
+For this build my initial spin for the background was correlated to the Goblin Witch Doctor story. This Half-Orc was a study subject of that goblin, during the war. The fact that someone could be so hard to take down was fascinating.
+>"GLORAUSAN AVO GRUUUUUUUUMSH!". Giants are big stupid and slow, it is a pleasure to hear the crack of their shins or crash their ankles. The rage inside me, it keeps me alive, I need it. The battlefield moves in slow motion and I'm like a cracklight of the sky, hitting hard and fast. I don't feel them, I do not care.
+
+>The goblin keeps looking at me, I hate it. He did something to me more than once. I am sure that I was going to meet Gruumsh and battle him and then dine to his table but instead I opened my eyes looking at the gray smokey sky. I stood up, grabbed my weapon and again another giant down.
+
+>This morning someone told me that humans raided my village, it's impossible. I cannot leave here, I cannot abandon battle! Still if the lie is true, I need vengeance... I'll decide tonight after this battle.
 
 ## Priority for abilities and their distribution <a name="abilities"></a>
 I AM USING A 27 POINT BUY, if you are using a different method to allocate abilities, I'm sure you are intelligent enough to understand what to do.
