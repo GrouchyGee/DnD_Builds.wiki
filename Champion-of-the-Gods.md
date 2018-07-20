@@ -15,7 +15,8 @@ THIS IS NOT A GUIDE.
 This is a concept build that may or may not be optimized. While the tendency is usually to "make things work well", the building process is driven by the concept, so there could be better choices available to min-max a similar build.
 
 ## Concept of the build <a name="concept"></a>
-For this build my initial spin for the background was correlated to the Goblin Witch Doctor story. During the war, this Half-Orc was a study subject of that goblin because the fact that someone could be so hard to take down was fascinating.
+For this build I have two different spins, one was my idea the other one came out in a conversation with my friend S.
+My personal spin for the background was correlated to the Goblin Witch Doctor story. During the war, this Half-Orc was a study subject of that goblin because the fact that someone could be so hard to take down was fascinating.
 
 >"GLORAUSAN AVO GRUUUUUUUUMSH!". Giants are big stupid and slow, it is a pleasure to hear the crack of their shins or crash their ankles. The rage inside me, it keeps me alive, I need it. The battlefield moves in slow motion and I'm like a cracklight of the sky, hitting hard and fast. I don't feel them, I do not care.
 
@@ -23,6 +24,8 @@ For this build my initial spin for the background was correlated to the Goblin W
 
 >This morning someone told me that humans raided my village, it's impossible. I cannot leave here, I cannot abandon battle! Still if the lie is true, I need vengeance... I'll decide tonight after this battle.
 
+My friend's spin on this build concept was instead about this warrior figure, a legend called the Undying Warrior. The TL;DR of the story is that in a primitive tribe there is this warrior that seems unable to die... well not really. The warrior can die, but can also be resurrected with ease. So the tribe keeps him dead until there is a hard task to overcame for which the warrior gets resurrected and then killed at the end of the task. The warrior is tired of this cycle since he is awaken on different eras where everything is changed. He doesn't have relatives alive anymore, he is alone and he has to serve the present chief of the village doesn't matter the reasons. He would like to just rest in peace for ever.
+ 
 ## Priority for abilities and their distribution <a name="abilities"></a>
 I AM USING A 27 POINT BUY, if you are using a different method to allocate abilities, I'm sure you are intelligent enough to understand what to do.
 
