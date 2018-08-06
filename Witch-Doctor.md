@@ -99,4 +99,4 @@ One alternative is to take 2 more levels in Fighter (Eldritch Knight) possibly a
 Another alternative is to take 2 levels in Wizard school of Necromancy and snag ___Reaper___ and some cool Wizard cantrips and spells.
 
 ## Final Thoughts <a name="thoughts"></a>
-This build seems to be very resilient and being a Cleric is per se very versatile. You could hold the line in melee as you can act as a medium range blaster. Even though going in with Spirit Guardian doing necrotic damage and Vampiric Touch having beefy HP ad a nice AC makes this guy a pain to deal with.
+This build seems to be very resilient and being a Cleric is per se very versatile. You could hold the line in melee as well as you can act as a medium range threat. Going in battle with Spirit Guardian doing necrotic damage or Vampiric Touch having beefy HP ad a nice AC makes this guy a pain to deal with.
