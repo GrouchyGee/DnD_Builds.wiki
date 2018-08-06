@@ -1,5 +1,5 @@
 ## Goblin / VHuman
-## Fighter 1 (2-3) / Death Cleric X
+## Fighter 1 (2-3) ***or*** Wizard Necromancer 2 / Death Cleric X
 
 # Table of Content
 1. [Introduction](#introduction)
